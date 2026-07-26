@@ -60,18 +60,6 @@ SEO & Marketing Sprint
 
 ---
 
-## 📂 Selected case studies
-- [Project A — E-commerce for Kenyan retailer](#) — 3× increase in conversions  
-- [Project B — Mobile app for service marketplace](#) — 50k+ downloads in 6 months  
-(Portfolio & case studies available on our website — link above.)
-
----
-
-## 💬 Testimonials
-"code4flare transformed our online presence and doubled our leads in 3 months." — Client, Nairobi  
-"Fast delivery, clear communication, and measurable results." — Founder, Nairobi
-
----
 
 ## 📞 Let’s build something great
 Ready to launch, scale, or refresh your digital presence in Kenya?
