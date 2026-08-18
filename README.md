@@ -3,7 +3,7 @@ Branding • Web & Mobile • Web Apps • SEO & Marketing — Based in Kenya
 
 [![Location](https://img.shields.io/badge/Location-Kenya-006400)](https://www.google.com/maps)
 [![Website](https://img.shields.io/badge/Website-code4flare.com-blue)](https://code4flare.com)
-[![Contact](https://img.shields.io/badge/Email-cod34flare%40gmail.com-orange)](mailto:cod34flare@gmail.com)
+[![Contact](https://img.shields.io/badge/Email-contact%40code4flare.com-orange)](mailto:contact@code4flare.com)
 
 Welcome to code4flare — we ignite brands with beautiful design, robust apps, and growth-first digital marketing. We help startups, SMEs, and enterprises in Kenya and across Africa build high-converting web and mobile experiences and get them found.
 
