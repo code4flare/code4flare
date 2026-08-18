@@ -67,7 +67,7 @@ Ready to launch, scale, or refresh your digital presence in Kenya?
 - Website: https://code4flare.com  
 - GitHub: https://github.com/code4flare  
 
-Prefer WhatsApp? Message +254 7XX XXX XXX (or add your preferred contact method)
+Prefer WhatsApp? Message +254 755 469 085 (or add your preferred contact method)
 
 ---
 
