@@ -63,7 +63,7 @@ SEO & Marketing Sprint
 
 ## 📞 Let’s build something great
 Ready to launch, scale, or refresh your digital presence in Kenya?
-- Email: cod34flare@gmail.com  
+- Email: contact@code4flare.com  
 - Website: https://code4flare.com  
 - GitHub: https://github.com/code4flare  
 
